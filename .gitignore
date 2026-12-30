@@ -1,0 +1,31 @@
+
+# Dataset files (keep data locally)
+data/
+*.csv
+*.xlsx
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed datasets
+*.zip
